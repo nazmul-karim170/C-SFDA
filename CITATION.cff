@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "C-SFDA: A Curriculum Learning Aided Self-Training Framework for Efficient Source Free Domain Adaptation"
+type: software
+repository-code: "https://github.com/nazmul-karim170/C-SFDA"
+license: MIT
+authors:
+  - family-names: Karim
+    given-names: Nazmul
+  - family-names: Mithun
+    given-names: Niluthpol Chowdhury
+  - family-names: Rajvanshi
+    given-names: Abhinav
+  - family-names: Chiu
+    given-names: Han-pang
+  - family-names: Samarasekera
+    given-names: Supun
+  - family-names: Rahnavard
+    given-names: Nazanin
+identifiers:
+  - type: other
+    value: "arXiv:2303.17132"
+    description: arXiv preprint
+preferred-citation:
+  type: conference-paper
+  title: "C-SFDA: A Curriculum Learning Aided Self-Training Framework for Efficient Source Free Domain Adaptation"
+  authors:
+    - family-names: Karim
+      given-names: Nazmul
+    - family-names: Mithun
+      given-names: Niluthpol Chowdhury
+    - family-names: Rajvanshi
+      given-names: Abhinav
+    - family-names: Chiu
+      given-names: Han-pang
+    - family-names: Samarasekera
+      given-names: Supun
+    - family-names: Rahnavard
+      given-names: Nazanin
+  collection-title: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+  year: 2023
+  start: 24120
+  end: 24131
+  url: "https://openaccess.thecvf.com/content/CVPR2023/html/Karim_C-SFDA_A_Curriculum_Learning_Aided_Self-Training_Framework_for_Efficient_Source_CVPR_2023_paper.html"
