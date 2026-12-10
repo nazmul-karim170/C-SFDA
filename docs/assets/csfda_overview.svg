@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 490" width="1000" height="490">
+<title>C-SFDA method overview</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#424a53"/></marker>
+<marker id="arg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8c959f"/></marker></defs>
+<rect x="0" y="0" width="1000" height="490" fill="#ffffff"/>
+<rect x="20" y="180" width="140" height="90" rx="10" ry="10" fill="#f6f8fa" stroke="#424a53" stroke-width="1.6"/>
+<text x="90.0" y="211.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2328">Unlabeled</text>
+<text x="90.0" y="230.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">target images</text>
+<text x="90.0" y="249.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">(no source data)</text>
+<rect x="200" y="60" width="160" height="90" rx="10" ry="10" fill="#eef4fb" stroke="#3b6ea5" stroke-width="1.6"/>
+<text x="280.0" y="91.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2328">L augmented views</text>
+<text x="280.0" y="110.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">(L = 12 in the paper)</text>
+<text x="280.0" y="129.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">conf. + uncertainty</text>
+<rect x="200" y="310" width="160" height="90" rx="10" ry="10" fill="#eef4fb" stroke="#3b6ea5" stroke-width="1.6"/>
+<text x="280.0" y="341.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2328">Two aug. views</text>
+<text x="280.0" y="360.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">q and k</text>
+<text x="280.0" y="379.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">label-free contrastive</text>
+<path d="M160,205 L198,125" fill="none" stroke="#424a53" stroke-width="1.6"/>
+<polygon points="198.0,125.0 190.1,131.2 198.2,135.1" fill="#424a53"/>
+<path d="M160,245 L198,335" fill="none" stroke="#424a53" stroke-width="1.6"/>
+<polygon points="198.0,335.0 198.6,325.0 190.4,328.5" fill="#424a53"/>
+<rect x="400" y="60" width="165" height="90" rx="10" ry="10" fill="#fff8e6" stroke="#b7791f" stroke-width="1.6"/>
+<text x="482.5" y="91.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2328">Teacher (EMA)</text>
+<text x="482.5" y="110.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">aug.-averaged prediction</text>
+<text x="482.5" y="129.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">init. from source model</text>
+<rect x="400" y="310" width="165" height="90" rx="10" ry="10" fill="#fff8e6" stroke="#b7791f" stroke-width="1.6"/>
+<text x="482.5" y="341.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2328">Student</text>
+<text x="482.5" y="360.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">ResNet + bottleneck</text>
+<text x="482.5" y="379.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">init. from source model</text>
+<path d="M360,105 L398,105" fill="none" stroke="#424a53" stroke-width="1.6"/>
+<polygon points="398.0,105.0 389.0,100.5 389.0,109.5" fill="#424a53"/>
+<path d="M360,355 L398,355" fill="none" stroke="#424a53" stroke-width="1.6"/>
+<polygon points="398.0,355.0 389.0,350.5 389.0,359.5" fill="#424a53"/>
+<path d="M482,308 L482,152" fill="none" stroke="#8c959f" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polygon points="482.0,152.0 477.5,161.0 486.5,161.0" fill="#8c959f"/>
+<text x="490" y="235" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">EMA update</text>
+<rect x="605" y="40" width="210" height="130" rx="10" ry="10" fill="#eefaf1" stroke="#2f855a" stroke-width="1.6"/>
+<text x="710.0" y="72.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2328">Pseudo-label selection</text>
+<text x="710.0" y="91.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">high confidence (mean prob.)</text>
+<text x="710.0" y="110.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">AND low uncertainty (std.)</text>
+<text x="710.0" y="129.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">+ top-2 margin rescue</text>
+<text x="710.0" y="148.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">class-balanced weights</text>
+<path d="M565,105 L603,105" fill="none" stroke="#424a53" stroke-width="1.6"/>
+<polygon points="603.0,105.0 594.0,100.5 594.0,109.5" fill="#424a53"/>
+<rect x="845" y="30" width="140" height="62" rx="10" ry="10" fill="#ffffff" stroke="#2f855a" stroke-width="1.6"/>
+<text x="915.0" y="56.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2328">Reliable set</text>
+<text x="915.0" y="75.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">class-balanced CE</text>
+<rect x="845" y="118" width="140" height="62" rx="10" ry="10" fill="#ffffff" stroke="#c53030" stroke-width="1.6"/>
+<text x="915.0" y="144.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2328">Less reliable set</text>
+<text x="915.0" y="163.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">label propagation (MSE)</text>
+<path d="M815,85 L843,63" fill="none" stroke="#424a53" stroke-width="1.6"/>
+<polygon points="843.0,63.0 833.1,65.0 838.7,72.1" fill="#424a53"/>
+<path d="M815,125 L843,147" fill="none" stroke="#424a53" stroke-width="1.6"/>
+<polygon points="843.0,147.0 838.7,137.9 833.1,145.0" fill="#424a53"/>
+<rect x="605" y="290" width="380" height="120" rx="10" ry="10" fill="#f7f2fc" stroke="#6b46c1" stroke-width="1.6"/>
+<text x="795.0" y="317.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2328">Curriculum-weighted objective</text>
+<text x="795.0" y="336.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">L = μr·CE(reliable) + (1−μr)·L_P(less reliable)</text>
+<text x="795.0" y="355.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">+ μc·L_C(all samples, label-free)</text>
+<text x="795.0" y="374.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">μr starts at 1 and decays with batch difficulty d = τu / τc</text>
+<text x="795.0" y="393.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">μc starts at 0.5 and decays exponentially</text>
+<path d="M915,182 L915,288" fill="none" stroke="#424a53" stroke-width="1.6"/>
+<polygon points="915.0,288.0 919.5,279.0 910.5,279.0" fill="#424a53"/>
+<path d="M565,355 L603,355" fill="none" stroke="#424a53" stroke-width="1.6"/>
+<polygon points="603.0,355.0 594.0,350.5 594.0,359.5" fill="#424a53"/>
+<path d="M795,412 C795,465 482,465 482,404" fill="none" stroke="#8c959f" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polygon points="482.0,404.0 477.5,413.0 486.5,413.0" fill="#8c959f"/>
+<text x="640" y="474" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">gradient step on the student only</text>
+</svg>
